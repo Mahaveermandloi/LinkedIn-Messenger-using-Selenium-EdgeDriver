@@ -1,0 +1,64 @@
+# -------------------------
+# Python virtual environment
+# -------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -------------------------
+# Python cache / compiled files
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.log
+
+# -------------------------
+# Jupyter / VSCode / PyCharm
+# -------------------------
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.code-workspace
+
+# -------------------------
+# Environment files
+# -------------------------
+.env
+*.env
+
+# -------------------------
+# OS-specific junk
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Build / distribution files
+# -------------------------
+build/
+dist/
+*.egg-info/
+
+# -------------------------
+# Excel or temporary data
+# -------------------------
+linkedin_message_log.xlsx
+*.tmp
+*.bak
+
+# -------------------------
+# Selenium driver binaries
+# -------------------------
+msedgedriver.exe
+chromedriver.exe
+geckodriver.exe
+
+# -------------------------
+# Cache folders
+# -------------------------
+.cache/
+logs/

@@ -1,0 +1,16 @@
+# linkedin_bot/
+# │
+# ├── main.py
+# ├── config.py
+# ├── helpers/
+# │   ├── __init__.py
+# │   ├── driver.py
+# │   ├── linkedin_login.py
+# │   ├── connections.py
+# │   ├── message.py
+# │   ├── profile.py
+# │   └── excel_log.py
+# ├── .env
+# ├── requirements.txt
+# └── linkedin_message_log.xlsx
+
